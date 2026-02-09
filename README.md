@@ -22,7 +22,7 @@
 
   <div class="section">
     <h2>📥 Clone Repository</h2>
-    <pre><code>git clone https://github.com/TechnoCraftX/pydirbrut.git</code></pre>
+    <pre><code>git clone https://github.com/TechnoCraftX/rockbrut.git</code></pre>
   </div>
 
   <div class="section">
