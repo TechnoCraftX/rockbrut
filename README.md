@@ -27,8 +27,8 @@
 
   <div class="section">
     <h2>▶️ Run Tool</h2>
-    <pre><code>python pydirbrut.py w     # Website mode
-python pydirbrut.py ssh   # SSH mode</code></pre>
+    <pre><code>python rockbrut.py w     # Website mode
+python rockbrut.py ssh   # SSH mode</code></pre>
   </div>
 
   <div class="section">
