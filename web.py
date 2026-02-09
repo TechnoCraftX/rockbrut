@@ -17,7 +17,7 @@ def test(w,fi):
 
   
       #else:
-        #print("")
+        #print("AB")
       
     return res    
 

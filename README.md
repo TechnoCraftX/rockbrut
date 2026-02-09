@@ -17,7 +17,7 @@
 </head>
 <body>
 
-  <h1>PyDirBrute</h1>
+  <h1>rockbrut</h1>
   <p>This tool performs website directory scanning and SSH brute force testing.</p>
 
   <div class="section">
